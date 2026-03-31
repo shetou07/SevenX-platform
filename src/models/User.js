@@ -13,6 +13,8 @@ const userSchema = new mongoose.Schema(
     location: { type: String },
     resumeUrl: { type: String },
     refreshToken: { type: String, select: false },
+    resetPasswordToken: { type: String, select: false },
+    resetPasswordExpires: { type: Date, select: false },
   },
   { timestamps: true }
 );

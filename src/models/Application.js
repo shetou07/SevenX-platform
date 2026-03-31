@@ -10,7 +10,7 @@ const applicationSchema = new mongoose.Schema(
     resumeUrl: { type: String },
     portfolioUrl: { type: String },
     answers: [answerSchema],
-    status: { type: String, enum: ['pending', 'reviewed', 'shortlisted', 'rejected', 'hired'], default: 'pending' },
+    status: { type: String, enum: ['pending', 'reviewed', 'shortlisted', 'rejected', 'hired', 'withdrawn'], default: 'pending' },
     step: { type: Number, enum: [1, 2, 3], default: 1 },
     notes: { type: String },
   },

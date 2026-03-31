@@ -20,4 +20,7 @@ const jobSchema = new mongoose.Schema(
   { timestamps: true }
 );
 
+// text index for search
+jobSchema.index({ title: 'text', description: 'text', company: 'text' });
+
 module.exports = mongoose.model('Job', jobSchema);

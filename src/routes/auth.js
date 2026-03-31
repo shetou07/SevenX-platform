@@ -15,5 +15,7 @@ router.patch('/me', authenticateToken, validate(updateMeSchema), authController.
 
 router.post('/me/avatar', authenticateToken, avatarUpload.single('avatar'), authController.uploadAvatar);
 router.post('/me/resume', authenticateToken, resumeUpload.single('resume'), authController.uploadResume);
+router.post('/forgot-password', validate(require('../validators/authSchemas').forgotPasswordSchema), authController.forgotPassword);
+router.post('/reset-password', validate(require('../validators/authSchemas').resetPasswordSchema), authController.resetPassword);
 
 module.exports = router;
